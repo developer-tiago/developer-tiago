@@ -11,8 +11,8 @@ Desenvolvedor com mais de 3 anos construindo aplicações web e plataformas **Sa
 
 - **Avint** · SaaS multi-tenant para funerárias, em produção desde nov/2026. São 10 aplicações (2 APIs em AdonisJS/TypeScript, painel em Vue 3, sites white-label em Nuxt 4, back-office com CRM, portal do associado), **6 gateways de pagamento**, assistente com IA (RAG no Cloudflare Workers AI), deploy na AWS e mais de 300 arquivos de teste (Japa, Vitest, Playwright).
 - **Tomazzo** · SaaS multi-tenant para pizzarias em Laravel 13 + Vue 3 + Nuxt 4: pedidos, cardápio meio a meio, loja online, cobrança por assinatura (Asaas/AbacatePay), filas para impressão de pedidos e CI/CD com testes E2E.
-- **Rotik** · Principal desenvolvedor do painel administrativo (70 clientes): checkout e assinaturas com Stripe e Iugu (**100% da cobrança automatizada**), notas fiscais (Notazz), contratos (Clicksign), Pipefy (GraphQL), Huggy e API pública com JWT.
-- **Vitale Prime** · Sistema de gestão para clínicas em Laravel com mais de **219 mil pacientes** e 105 mil agendamentos; lidero os módulos financeiro e de estoque.
+- **Rotik** · Painel administrativo (70 clientes): checkout e assinaturas com Stripe e Iugu (**100% da cobrança automatizada**), notas fiscais (Notazz), contratos (Clicksign), Pipefy (GraphQL), Huggy e API pública com JWT.
+- **Vitale Prime** · Sistema de gestão para clínicas em Laravel com mais de **219 mil pacientes** e 105 mil agendamentos; API multi-tenant em Laravel 13, front-end em Vue.js (1.000+ componentes) e sites em Nuxt 4; lidero os módulos financeiro e de estoque e criei internação e ponto eletrônico com reconhecimento facial.
 
 > O código desses projetos é privado. Posso mostrar e explicar em uma conversa técnica.
 
