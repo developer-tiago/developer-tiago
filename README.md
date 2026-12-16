@@ -1,7 +1,7 @@
 # Olá, eu sou o Tiago Paulo 👋
 
 **Desenvolvedor Full Stack Pleno** · PHP · Laravel · Vue.js · Nuxt.js · TypeScript · Node.js
-📍 Marília, SP · 💼 Aberto a oportunidades **remotas** (CLT ou PJ)
+📍 Marília, SP
 
 Desenvolvedor com mais de 3 anos construindo aplicações web e plataformas **SaaS B2B**, com foco em APIs REST, sistemas multi-tenant e integrações de pagamento. Gosto de transformar regra de negócio complexa em código organizado, testado e fácil de manter.
 
