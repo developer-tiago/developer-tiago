@@ -54,6 +54,12 @@ Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, bac
 - Mais de 300 arquivos de teste com Japa e Vitest, além de E2E com Playwright
 - CI/CD com GitHub Actions e deploy na AWS com Docker
 
+**Observabilidade**
+
+- **Sentry:** erros e performance, com o tempo de cada rota e de cada query SQL
+- **Better Stack:** logs centralizados, monitor de disponibilidade da API e alerta quando uma rotina agendada não roda
+- **PostHog:** análise de uso do produto no painel
+
 **Em desenvolvimento: emissão de NFS-e nacional em um serviço de filas próprio**
 
 - Node.js 24, BullMQ e Redis, com fila de tempo real separada da fila de lotes
@@ -95,7 +101,8 @@ Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e
 | **Front-end** | Vue.js 3, Nuxt.js (SSR/SSG), TypeScript, Pinia, Tailwind CSS, PrimeVue, DaisyUI |
 | **Dados** | MySQL, MariaDB, MongoDB, Redis |
 | **Testes** | PHPUnit, Japa, Vitest, Playwright |
-| **Infra** | Docker, AWS (EC2, S3), Vercel, Cloudflare Workers, GitHub Actions, Sentry, Better Stack, PostHog |
+| **Infra** | Docker, AWS (EC2, S3), Vercel, Cloudflare Workers, GitHub Actions |
+| **Observabilidade** | Sentry, Better Stack, PostHog |
 | **Arquitetura** | Multi-tenant, arquitetura em camadas, SOLID, Clean Code |
 
 ## Outros projetos no ar
