@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/topo-mobile.svg">
-  <img src="assets/topo.svg" width="100%" alt="Tiago Paulo, Desenvolvedor Full Stack Pleno. SaaS multi-tenant, APIs REST e integrações entre sistemas. PHP, Laravel, Vue.js, Nuxt.js, TypeScript e Node.js.">
+  <source media="(max-width: 600px)" srcset="assets/topo-mobile.svg?v=2">
+  <img src="assets/topo.svg?v=2" width="100%" alt="Tiago Paulo, Desenvolvedor Full Stack Pleno. SaaS multi-tenant, APIs REST e integrações entre sistemas. PHP, Laravel, Vue.js, Nuxt.js, TypeScript e Node.js.">
 </picture>
 
 Desenvolvo aplicações web e plataformas **SaaS B2B** há mais de 3 anos, do banco de dados à interface. Trabalho principalmente com **PHP/Laravel** e **Vue.js/Nuxt.js**, e também com **Node.js (AdonisJS)** e TypeScript.
@@ -10,8 +10,8 @@ Desenvolvo aplicações web e plataformas **SaaS B2B** há mais de 3 anos, do ba
 ## Experiência
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/trajetoria-mobile.svg">
-  <img src="assets/trajetoria.svg" width="100%" alt="Linha do tempo. Vitale Prime: ago/2023 a jul/2024 e jul/2025 até hoje. Rotik: ago/2024 a jul/2025. Tomazzo: desde dez/2025. Avint: desde abr/2026.">
+  <source media="(max-width: 600px)" srcset="assets/trajetoria-mobile.svg?v=2">
+  <img src="assets/trajetoria.svg?v=2" width="100%" alt="Linha do tempo. Vitale Prime: ago/2023 a jul/2024 e jul/2025 até hoje. Rotik: ago/2024 a jul/2025. Tomazzo: desde dez/2025. Avint: desde abr/2026.">
 </picture>
 
 ### Vitale Prime · Full Stack Pleno
@@ -42,8 +42,8 @@ Painel administrativo da plataforma, com **70 clientes ativos** e **100% da cobr
 
 <a href="https://avint.com.br">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/avint-mobile.svg">
-  <img src="assets/avint.svg" width="100%" alt="Avint: gestão multi-tenant para funerárias, 10 aplicações, em produção desde nov/2026. Abrir avint.com.br.">
+  <source media="(max-width: 600px)" srcset="assets/avint-mobile.svg?v=2">
+  <img src="assets/avint.svg?v=2" width="100%" alt="Avint: gestão multi-tenant para funerárias, 10 aplicações, em produção desde nov/2026. Abrir avint.com.br.">
 </picture>
 </a>
 
@@ -69,8 +69,8 @@ Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, bac
 
 <a href="https://tomazzo.com.br">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/tomazzo-mobile.svg">
-  <img src="assets/tomazzo.svg" width="100%" alt="Tomazzo: gestão e delivery para pizzarias, em produção desde dez/2026. Abrir tomazzo.com.br.">
+  <source media="(max-width: 600px)" srcset="assets/tomazzo-mobile.svg?v=2">
+  <img src="assets/tomazzo.svg?v=2" width="100%" alt="Tomazzo: gestão e delivery para pizzarias, em produção desde dez/2026. Abrir tomazzo.com.br.">
 </picture>
 </a>
 
