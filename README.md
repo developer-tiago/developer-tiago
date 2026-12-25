@@ -74,11 +74,22 @@ Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, bac
 </picture>
 </a>
 
-Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e loja online com checkout.
+Fundador, em produto desenvolvido em dupla. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e loja online com checkout.
 
-- API em camadas com isolamento multi-tenant e filas para impressão de pedidos
-- Webhooks de WhatsApp e cobrança por assinatura
-- 26 suítes E2E com Playwright, executadas em cada pull request
+**O que desenvolvi**
+
+- API em Laravel com arquitetura em camadas, isolamento multi-tenant e PostgreSQL
+- Tom, assistente de ajuda com IA: RAG em Cloudflare Workers, com máscara de dados pessoais
+- Modo garçom para celular, cupons de desconto, relatórios com exportação para Excel e taxa de entrega por bairro
+- Verificação em duas etapas no back-office, por aplicativo autenticador e e-mail
+- Mais de 50 arquivos de teste com PHPUnit e 42 suítes E2E com Playwright, executadas a cada push
+
+**O que o produto também tem, feito em equipe**
+
+- Integração com iFood e 99Food, em fase de homologação
+- Leitura do cardápio por foto ou PDF com Gemini, com conferência do dono antes de salvar
+- Pagamento online com Stripe Connect: cada loja recebe na própria conta
+- Aplicativo desktop para impressão térmica em Windows, macOS e Linux
 
 > O código desses projetos é privado. Posso mostrar e explicar em uma conversa técnica.
 
@@ -89,7 +100,7 @@ Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e
 | **Atendimento e processos** | Huggy, HelpCenter.io, Pipefy (GraphQL), webhooks de WhatsApp |
 | **Contratos e notas fiscais** | Clicksign, Notazz |
 | **Pagamentos** | Stripe, Iugu, Asaas, Pagar.me, AbacatePay, Vindi |
-| **IA** | Cloudflare Workers AI, Vectorize |
+| **IA** | Cloudflare Workers AI, Vectorize, Gemini |
 | **E-mail e arquivos** | Elastic Email, AWS S3 |
 | **Dados cadastrais** | Consulta de CNPJ |
 
@@ -99,7 +110,7 @@ Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e
 |:--|:--|
 | **Back-end** | PHP, Laravel, Node.js, AdonisJS, APIs REST, GraphQL, filas e jobs (BullMQ), Sanctum/JWT |
 | **Front-end** | Vue.js 3, Nuxt.js (SSR/SSG), TypeScript, Pinia, Tailwind CSS, PrimeVue, DaisyUI |
-| **Dados** | MySQL, MariaDB, MongoDB, Redis |
+| **Dados** | MySQL, MariaDB, PostgreSQL, MongoDB, Redis |
 | **Testes** | PHPUnit, Japa, Vitest, Playwright |
 | **Infra** | Docker, AWS (EC2, S3), Vercel, Cloudflare Workers, GitHub Actions |
 | **Observabilidade** | Sentry, Better Stack, PostHog |
