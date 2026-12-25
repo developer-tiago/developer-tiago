@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/topo-mobile.svg">
-  <img src="assets/topo.svg" width="100%" alt="Tiago Paulo, Desenvolvedor Full Stack Pleno. SaaS multi-tenant, APIs REST e integrações de pagamento. PHP, Laravel, Vue.js, Nuxt.js, TypeScript e Node.js.">
+  <img src="assets/topo.svg" width="100%" alt="Tiago Paulo, Desenvolvedor Full Stack Pleno. SaaS multi-tenant, APIs REST e integrações entre sistemas. PHP, Laravel, Vue.js, Nuxt.js, TypeScript e Node.js.">
 </picture>
 
 Desenvolvo aplicações web e plataformas **SaaS B2B** há mais de 3 anos, do banco de dados à interface. Trabalho principalmente com **PHP/Laravel** e **Vue.js/Nuxt.js**, e também com **Node.js (AdonisJS)** e TypeScript.
@@ -49,7 +49,7 @@ Painel administrativo da plataforma, com **70 clientes ativos** e **100% da cobr
 
 Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, back-office com CRM, portal do associado e sites white-label.
 
-- **6 gateways de pagamento** integrados via webhooks: Asaas, Stripe, AbacatePay, Pagar.me, Iugu e Vindi
+- Planos funerários, assinaturas e contratos com assinatura digital, integrados a 6 gateways e à Clicksign
 - Assistente de ajuda com IA: RAG com Cloudflare Workers AI, Vectorize e Mistral Small
 - Mais de 300 arquivos de teste com Japa e Vitest, além de E2E com Playwright
 - CI/CD com GitHub Actions e deploy na AWS com Docker
@@ -71,19 +71,29 @@ Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, bac
 Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e loja online com checkout.
 
 - API em camadas com isolamento multi-tenant e filas para impressão de pedidos
-- Cobrança por assinatura com Asaas e AbacatePay
+- Webhooks de WhatsApp e cobrança por assinatura
 - 26 suítes E2E com Playwright, executadas em cada pull request
 
 > O código desses projetos é privado. Posso mostrar e explicar em uma conversa técnica.
 
+## Integrações
+
+| Área | Serviços |
+|:--|:--|
+| **Atendimento e processos** | Huggy, HelpCenter.io, Pipefy (GraphQL), webhooks de WhatsApp |
+| **Contratos e notas fiscais** | Clicksign, Notazz |
+| **Pagamentos** | Stripe, Iugu, Asaas, Pagar.me, AbacatePay, Vindi |
+| **IA** | Cloudflare Workers AI, Vectorize |
+| **E-mail e arquivos** | Elastic Email, AWS S3 |
+| **Dados cadastrais** | Consulta de CNPJ |
+
 ## Stack
 
-| | |
+| Área | Tecnologias |
 |:--|:--|
 | **Back-end** | PHP, Laravel, Node.js, AdonisJS, APIs REST, GraphQL, filas e jobs (BullMQ), Sanctum/JWT |
 | **Front-end** | Vue.js 3, Nuxt.js (SSR/SSG), TypeScript, Pinia, Tailwind CSS, PrimeVue, DaisyUI |
 | **Dados** | MySQL, MariaDB, MongoDB, Redis |
-| **Integrações** | Stripe, Iugu, Asaas, Pagar.me, AbacatePay, Vindi, Notazz, Clicksign, Pipefy |
 | **Testes** | PHPUnit, Japa, Vitest, Playwright |
 | **Infra** | Docker, AWS (EC2, S3), Vercel, Cloudflare Workers, GitHub Actions, Sentry, Better Stack, PostHog |
 | **Arquitetura** | Multi-tenant, arquitetura em camadas, SOLID, Clean Code |
