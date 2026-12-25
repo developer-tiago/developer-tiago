@@ -1,47 +1,95 @@
-# Olá, eu sou o Tiago Paulo 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/topo-mobile.svg">
+  <img src="assets/topo.svg" width="100%" alt="Tiago Paulo, Desenvolvedor Full Stack Pleno. SaaS multi-tenant, APIs REST e integrações de pagamento. PHP, Laravel, Vue.js, Nuxt.js, TypeScript e Node.js.">
+</picture>
 
-**Desenvolvedor Full Stack Pleno** · PHP · Laravel · Vue.js · Nuxt.js · TypeScript · Node.js
-📍 Marília, SP
+Desenvolvo aplicações web e plataformas **SaaS B2B** há mais de 3 anos, do banco de dados à interface. Trabalho principalmente com **PHP/Laravel** e **Vue.js/Nuxt.js**, e também com **Node.js (AdonisJS)** e TypeScript.
 
-Desenvolvedor com mais de 3 anos construindo aplicações web e plataformas **SaaS B2B**, com foco em APIs REST, sistemas multi-tenant e integrações de pagamento. Gosto de transformar regra de negócio complexa em código organizado, testado e fácil de manter.
+📍 Marília, SP · [LinkedIn](https://www.linkedin.com/in/tiago-paulo-nascimento/) · [Instagram](https://www.instagram.com/tiaggo_p/)
 
----
+## Experiência
 
-### 🚀 Destaques
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/trajetoria-mobile.svg">
+  <img src="assets/trajetoria.svg" width="100%" alt="Linha do tempo. Vitale Prime: ago/2023 a jul/2024 e jul/2025 até hoje. Rotik: ago/2024 a jul/2025. Tomazzo: desde dez/2025. Avint: desde abr/2026.">
+</picture>
 
-- **Avint** · SaaS multi-tenant para funerárias, em produção desde nov/2026. São 10 aplicações (2 APIs em AdonisJS/TypeScript, painel em Vue 3, sites white-label em Nuxt 4, back-office com CRM, portal do associado), **6 gateways de pagamento**, assistente com IA (RAG no Cloudflare Workers AI), deploy na AWS e mais de 300 arquivos de teste (Japa, Vitest, Playwright).
-- **Tomazzo** · SaaS multi-tenant para pizzarias em Laravel 13 + Vue 3 + Nuxt 4: pedidos, cardápio meio a meio, loja online, cobrança por assinatura (Asaas/AbacatePay), filas para impressão de pedidos e CI/CD com testes E2E.
-- **Rotik** · Painel administrativo (70 clientes): checkout e assinaturas com Stripe e Iugu (**100% da cobrança automatizada**), notas fiscais (Notazz), contratos (Clicksign), Pipefy (GraphQL), Huggy e API pública com JWT.
-- **Vitale Prime** · Sistema de gestão para clínicas em Laravel com mais de **219 mil pacientes** e 105 mil agendamentos; API multi-tenant em Laravel 13, front-end em Vue.js (1.000+ componentes) e sites em Nuxt 4; lidero os módulos financeiro e de estoque e criei internação e ponto eletrônico com reconhecimento facial.
+### Vitale Prime · Full Stack Pleno
+Sistema de gestão para clínicas, com mais de **219 mil pacientes** e **105 mil agendamentos**.
+
+- APIs REST em Laravel 13 e PHP 8.4, com arquitetura multi-tenant
+- Liderança dos módulos financeiro e de estoque
+- Criação dos módulos de internação e de ponto eletrônico com reconhecimento facial
+- Front-end em Vue.js com mais de 1.000 componentes e sites em Nuxt 4
+
+<details>
+<summary>Primeira passagem, de ago/2023 a jul/2024</summary>
+<br>
+
+APIs REST em Laravel e telas a partir do Figma: prescrições, convênios, relatórios com exportação CSV, notificações, chat e hotsite.
+
+</details>
+
+### Rotik · Full Stack
+Painel administrativo da plataforma, com **70 clientes ativos** e **100% da cobrança automatizada**.
+
+- Checkout e assinaturas recorrentes com Stripe e Iugu, usando filas e jobs agendados
+- Emissão automática de notas fiscais (Notazz) e assinatura digital de contratos (Clicksign)
+- Automação de cadastro, vendas e cancelamentos com Pipefy (GraphQL) e Huggy
+- API pública com chave de API e JWT
+
+## Produtos próprios
+
+<a href="https://avint.com.br">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/avint-mobile.svg">
+  <img src="assets/avint.svg" width="100%" alt="Avint: gestão multi-tenant para funerárias, 10 aplicações, em produção desde nov/2026. Abrir avint.com.br.">
+</picture>
+</a>
+
+Co-fundador, com dois sócios. São **10 aplicações**, entre APIs, painel, back-office com CRM, portal do associado e sites white-label.
+
+- **6 gateways de pagamento** integrados via webhooks: Asaas, Stripe, AbacatePay, Pagar.me, Iugu e Vindi
+- Assistente de ajuda com IA: RAG com Cloudflare Workers AI, Vectorize e Mistral Small
+- Mais de 300 arquivos de teste com Japa e Vitest, além de E2E com Playwright
+- CI/CD com GitHub Actions e deploy na AWS com Docker
+
+**Em desenvolvimento: emissão de NFS-e nacional em um serviço de filas próprio**
+
+- Node.js 24, BullMQ e Redis, com fila de tempo real separada da fila de lotes
+- Proteção contra nota duplicada: resposta perdida é conferida na Sefin antes de reenviar
+- Circuit breaker, repetição com espera crescente e limite de envios por certificado
+- XML assinado (XMLDSig), conexão mTLS com certificado A1 e dados pessoais cifrados na fila
+
+<a href="https://tomazzo.com.br">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tomazzo-mobile.svg">
+  <img src="assets/tomazzo.svg" width="100%" alt="Tomazzo: gestão e delivery para pizzarias, em produção desde dez/2026. Abrir tomazzo.com.br.">
+</picture>
+</a>
+
+Fundador. Pedidos de balcão, mesa e delivery, cardápio com pizza meio a meio e loja online com checkout.
+
+- API em camadas com isolamento multi-tenant e filas para impressão de pedidos
+- Cobrança por assinatura com Asaas e AbacatePay
+- 26 suítes E2E com Playwright, executadas em cada pull request
 
 > O código desses projetos é privado. Posso mostrar e explicar em uma conversa técnica.
 
----
+## Stack
 
-### 🧠 Stack
+| | |
+|:--|:--|
+| **Back-end** | PHP, Laravel, Node.js, AdonisJS, APIs REST, GraphQL, filas e jobs (BullMQ), Sanctum/JWT |
+| **Front-end** | Vue.js 3, Nuxt.js (SSR/SSG), TypeScript, Pinia, Tailwind CSS, PrimeVue, DaisyUI |
+| **Dados** | MySQL, MariaDB, MongoDB, Redis |
+| **Integrações** | Stripe, Iugu, Asaas, Pagar.me, AbacatePay, Vindi, Notazz, Clicksign, Pipefy |
+| **Testes** | PHPUnit, Japa, Vitest, Playwright |
+| **Infra** | Docker, AWS (EC2, S3), Vercel, Cloudflare Workers, GitHub Actions, Sentry, Better Stack, PostHog |
+| **Arquitetura** | Multi-tenant, arquitetura em camadas, SOLID, Clean Code |
 
-**Back-end:** PHP · Laravel · Node.js · AdonisJS · APIs REST · GraphQL · Filas e jobs · Sanctum/JWT
-**Front-end:** Vue.js 3 · Nuxt.js (SSR/SSG) · TypeScript · Pinia · Tailwind CSS · PrimeVue · DaisyUI
-**Banco de dados:** MySQL · MariaDB · MongoDB
-**Pagamentos e integrações:** Stripe · Iugu · Asaas · Pagar.me · AbacatePay · Vindi · Notazz · Clicksign · Pipefy
-**Qualidade e infra:** PHPUnit · Japa · Vitest · Playwright · Docker · AWS (EC2, S3) · Vercel · Cloudflare Workers · GitHub Actions · Sentry
-**Arquitetura:** Multi-tenant · Arquitetura em camadas · SOLID · Clean Code · ACL por plano
+## Outros projetos no ar
 
----
+[Transportadora Almeida](https://transportadoraalmeida.com.br) · [Rocket Notes](https://rocketnotesproject.netlify.app) · [Food Explorer](https://foodexplorerproject.netlify.app)
 
-### 🧪 Projetos no ar
-
-- 🕊️ https://avint.com.br
-- 🍕 https://tomazzo.com.br
-- 🚚 https://transportadoraalmeida.com.br
-- 📝 https://rocketnotesproject.netlify.app
-- 🍔 https://foodexplorerproject.netlify.app
-
-> Alguns projetos podem levar alguns segundos para carregar por causa do "cold start" do servidor.
-
----
-
-### 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiago-paulo-nascimento/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tiaggo_p/)
+<sub>Rocket Notes e Food Explorer podem levar alguns segundos para carregar na primeira visita.</sub>
